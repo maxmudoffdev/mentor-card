@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #f4d04e;
+}
+.box {
+  width: 384px;
+  height: 522px;
+  background-color: #ffffff;
+  padding: 24px;
+}
+.box-top {
+  margin-bottom: 24px;
+}
+
+.top-image {
+  width: 336px;
+  height: 200px;
+  border-radius: 10px;
+}
+
+.
